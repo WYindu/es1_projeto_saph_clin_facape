@@ -9,7 +9,7 @@
 | **Ator primário** | TASI ou Médico Regulador |
 | **Atores secundários** | G6 — Auditoria |
 | **Objetivo** | Cancelar um chamado que esteja em estado permitido, registrando o motivo e o responsável pela ação. |
-| **Requisitos rastreados** | RF-G01-13 |
+| **Requisitos rastreados** | RF-G01-05 |
 | **Prioridade** | essencial |
 
 ## Pré-condições
@@ -91,4 +91,4 @@
 
 | RF | Classe | Sequência | Teste |
 | --- | --- | --- | --- |
-| RF-G01-13 | TelaGerenciamentoChamado, ControladorChamado, Chamado | Pendente | CT-G01-02 |
+| RF-G01-05 | TelaGerenciamentoChamado, ControladorChamado, Chamado | Pendente | CT-G01-04 |

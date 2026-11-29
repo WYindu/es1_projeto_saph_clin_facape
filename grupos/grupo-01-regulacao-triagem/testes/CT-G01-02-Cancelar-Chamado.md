@@ -1,11 +1,11 @@
-# CT-G01-02 — Cancelar Chamado
+# CT-G01-04 — Cancelar Chamado
 
 ## Identificação
 
 | Campo | Valor |
 | --- | --- |
-| **ID** | CT-G01-02 |
-| **Requisito rastreado** | RF-G01-13 |
+| **ID** | CT-G01-04 |
+| **Requisito rastreado** | RF-G01-05 |
 | **Caso de uso** | UC-G01-04 |
 | **Tipo** | funcional |
 | **Prioridade** | alta |
@@ -38,18 +38,4 @@ Verificar que um chamado em estado permitido pode ser cancelado com motivo, regi
 ## Resultado esperado
 
 - O cancelamento é aceito.
-- O status do chamado passa para `Cancelado`.
-- O motivo, o responsável e a data/hora são registrados.
-- O evento `CHAMADO_CANCELADO` é emitido.
-
-## Resultado obtido
-
-não executado
-
-## Critério de aceite
-
-Passou se o status for alterado para `Cancelado`, o motivo, responsável e data/hora forem registrados e o evento `CHAMADO_CANCELADO` for emitido; caso contrário, falhou.
-
-## Observações
-
-Teste ainda não executado. O cenário usa o status `Aberto`, permitido pelo RF-G01-13.
+- O status do chamado passa para

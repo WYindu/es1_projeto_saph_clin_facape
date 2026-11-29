@@ -9,7 +9,7 @@
 | **Ator primário** | Médico Regulador |
 | **Atores secundários** | G6 — Auditoria |
 | **Objetivo** | Reclassificar o risco de um chamado já classificado, registrando a nova prioridade e preservando o histórico de triagens. |
-| **Requisitos rastreados** | RF-G01-11 |
+| **Requisitos rastreados** | RF-G01-03 |
 | **Prioridade** | essencial |
 
 ## Pré-condições
@@ -93,4 +93,4 @@
 
 | RF | Classe | Sequência | Teste |
 | --- | --- | --- | --- |
-| RF-G01-11 | TelaTriagem, ControladorTriagem, Chamado, Triagem | Pendente | CT-G01-01 |
+| RF-G01-03 | TelaTriagem, ControladorTriagem, Chamado, Triagem | Pendente | CT-G01-03 |

@@ -1,0 +1,44 @@
+
+@startuml
+
+skinparam classAttributeIconSize 0
+
+class Chamado {
+  idChamado: int
+  dataHoraAbertura: DateTime
+  localizacao: String
+  queixaPrincipal: String
+  status: String
+  motivoCancelamento: String
+  dataHoraCancelamento: DateTime
+}
+
+class Solicitante {
+  idSolicitante: int
+  nome: String
+  telefone: String
+}
+
+class Triagem {
+  idTriagem: int
+  dataHora: DateTime
+  justificativa: String
+  profissionalResponsavel: String
+  tipoTriagem: String
+}
+
+class ClassificacaoRisco {
+  idClassificacao: int
+  nivel: String
+  cor: String
+  descricao: String
+}
+
+Solicitante "1" -- "0..*" Chamado : realiza
+Chamado "1" -- "0..*" Triagem : possui histórico
+Triagem "0..*" -- "1" ClassificacaoRisco : recebe
+
+Chamado "0..*" -- "0..1" Chamado : duplicado
+
+@enduml
+

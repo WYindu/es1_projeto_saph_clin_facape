@@ -15,7 +15,7 @@
 
 ## Objetivo
 
-Garantir que o mesmo chamados que relatam a mesma ocorrencia sejam registrados.
+Garantir que chamados que relatam a mesma ocorrência sejam registrados e abertos.
 
 ## Pré-condições
 

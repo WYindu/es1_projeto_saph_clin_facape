@@ -1,4 +1,4 @@
-# UC-G01-03 — Reclassificar Chamado
+# UC-G01-03 — reclassificar chamado
 
 ## Identificação
 

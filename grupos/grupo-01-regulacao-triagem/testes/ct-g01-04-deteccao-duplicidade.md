@@ -1,10 +1,10 @@
-# CT-G01-02 — Detecção de Duplicidade
+# CT-G01-04 — Detecção de Duplicidade
 
 ## Identificação
 
 | Campo | Valor |
 | --- | --- |
-| **ID** | CT-G01-02 |
+| **ID** | CT-G01-04 |
 | **Requisito rastreado** | RF-G01-04 (Detecção de Duplicidade) |
 | **Caso de uso** | UC-G01-01 (Registrar Chamado),  |
 | **Tipo** | Fronteira/Concorrência |

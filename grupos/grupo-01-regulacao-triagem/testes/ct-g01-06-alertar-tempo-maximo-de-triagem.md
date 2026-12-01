@@ -54,7 +54,7 @@ Nenhum alerta antes de 4 minutos desde o acolhimento; Alerta visual e sonoro emi
 
 ## Observações
 
-- Limites definidos na ADR: acolhimento até 90 segundos e triagem até 150 segundos, somando os 4 minutos da RN-01.
+Limites definidos na ADR: acolhimento até 90 segundos e triagem até 150 segundos, somando os 4 minutos da RN-01.
 
 ---
 

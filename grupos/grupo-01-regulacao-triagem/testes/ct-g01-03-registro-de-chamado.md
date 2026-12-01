@@ -4,7 +4,7 @@
 
 | Campo | Valor |
 | --- | --- |
-| **ID** | CT-G01-07 |
+| **ID** | CT-G01-03 |
 | **Requisito rastreado** | RF-G01-01 (Registrar Chamado) |
 | **Caso de uso** | UC-G01-01 (Registrar Chamado) |
 | **Tipo** | funcional |

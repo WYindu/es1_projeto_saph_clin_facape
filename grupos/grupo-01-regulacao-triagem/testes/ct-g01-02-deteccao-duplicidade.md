@@ -1,21 +1,18 @@
 # CT-G01-02 — Detecção de Duplicidade
 
-> Template. Copie para `testes/ct-XX-NN-nome.md`. Um caso de teste deriva de um
-> requisito; se você não sabe qual RF ele cobre, o teste não deveria existir.
-
 ## Identificação
 
 | Campo | Valor |
 | --- | --- |
 | **ID** | CT-G01-02 |
-| **Requisito rastreado** | RF-G01-04(Detecção de Duplicidade) |
+| **Requisito rastreado** | RF-G01-04 (Detecção de Duplicidade) |
 | **Caso de uso** | UC-G01-01 (Registrar Chamado),  |
 | **Tipo** | Fronteira/Concorrência |
 | **Prioridade** | alta |
 
 ## Objetivo
 
-Garantir que chamados que relatam a mesma ocorrência sejam registrados e abertos.
+Evitar o registro duplicado de chamados que relatam a mesma ocorrência.
 
 ## Pré-condições
 
@@ -38,7 +35,7 @@ Garantir que chamados que relatam a mesma ocorrência sejam registrados e aberto
 2. *O Acolhimento envia o chamado B para o TASI, antes de A ser aberto.*
 3. *O TASI recebe `localizacao`,`queixaPrincipal.descricaoA` e `solicitanteA` do chamado A.*
 4. *O TASI executa `verificarDuplicidade(L-01)` para A.*
-5. *Verificar a lista de chamados similares exibida ao TASI.*
+5. *Verifica a lista de chamados similares exibida ao TASI.*
 6. *O TASI abre o chamado A (`abrir`), que passa a "Aberto".*
 7. *O TASI recebe  `localizacao`,`queixaPrincipal.descricaoB` e `solicitanteB` do chamado B*
 8. *O TASI executa `verificarDuplicidade(L-01)` para B.*

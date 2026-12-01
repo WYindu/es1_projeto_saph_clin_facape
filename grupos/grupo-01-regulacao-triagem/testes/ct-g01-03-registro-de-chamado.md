@@ -1,10 +1,10 @@
-# CT-G01-01 — Registrar chamado
+# CT-G01-03 — Registrar chamado
 
 ## Identificação
 
 | Campo | Valor |
 | --- | --- |
-| **ID** | CT-G01-01 |
+| **ID** | CT-G01-07 |
 | **Requisito rastreado** | RF-G01-01 (Registrar Chamado) |
 | **Caso de uso** | UC-G01-01 (Registrar Chamado) |
 | **Tipo** | funcional |

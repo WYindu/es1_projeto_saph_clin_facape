@@ -37,4 +37,14 @@
 
 | Contrato | Destino | Campo crítico |
 | --- | --- | --- |
+<<<<<<< HEAD
 | — | Contrato C1 `chamado_classificado` para G2 | — |
+=======
+| chamado_classificado | Contrato C1 `chamado_classificado` para G2 | prioridade |
+
+## Pendências
+
+| Item | Impacto | Prazo interno |
+| --- | --- | --- |
+| | | |
+>>>>>>> b18143950ee95a536801baed06c85014a04c7a14

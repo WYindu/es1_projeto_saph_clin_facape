@@ -1,10 +1,10 @@
-# CT-G01-04 — Cancelar Chamado
+# CT-G01-02 — Cancelar Chamado
 
 ## Identificação
 
 | Campo | Valor |
 | --- | --- |
-| **ID** | CT-G01-04 |
+| **ID** | CT-G01-02 |
 | **Requisito rastreado** | RF-G01-05 |
 | **Caso de uso** | UC-G01-04 |
 | **Tipo** | funcional |

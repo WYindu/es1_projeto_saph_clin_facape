@@ -4,7 +4,7 @@
 
 | Campo | Valor |
 | --- | --- |
-| **ID** | CT-G01-03 |
+| **ID** | CT-G01-01 |
 | **Requisito rastreado** | RF-G01-03 |
 | **Caso de uso** | UC-G01-03 |
 | **Tipo** | funcional |

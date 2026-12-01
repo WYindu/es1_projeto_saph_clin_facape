@@ -53,3 +53,5 @@ O chamado existe com ID único, status "Aberto" e todos os dados enviados pelo A
 ## Observações
 
 - Ambiguidade: detalhar a forma de passagem de informações do Acolhimento para o TASI. 
+
+---

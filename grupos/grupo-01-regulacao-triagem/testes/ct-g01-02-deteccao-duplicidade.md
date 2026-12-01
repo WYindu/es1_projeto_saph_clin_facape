@@ -45,7 +45,7 @@ Evitar o registro duplicado de chamados que relatam a mesma ocorrência.
 
 ## Resultado esperado
 
-- A é aceito (`Aberto`); B é encerrado por duplicidade com motivo `CHAMADO_DUPLICADO` e vinculado a A como principal; evento `CHAMADO_DUPLICADO`; os dados de B (`Solicitante` e `QueixaPrincipal`) permanecem associados a A.
+A é aceito (`Aberto`); B é encerrado por duplicidade com motivo `CHAMADO_DUPLICADO` e vinculado a A como principal; evento `CHAMADO_DUPLICADO`; os dados de B (`Solicitante` e `QueixaPrincipal`) permanecem associados a A.
 
 ## Resultado obtido
 

@@ -48,7 +48,7 @@ O Médico Regulador `CRM-1234` é liberado logo após a confirmação do passo 6
 
 ## Resultado obtido
 
-`não executado`
+Idem resultado esperado
 
 ## Critério de aceite
 

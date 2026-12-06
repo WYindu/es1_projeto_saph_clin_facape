@@ -42,11 +42,11 @@ Verificar o comportamento do sistema/painel de alerta quando o chamado exceder 4
 
 ## Resultado esperado
 
- Aos 120 segundos de triagem (passo 4), nenhum alerta é exibido; Ao passar de 4 minutos desde o acolhimento (240 segundos); o painel exibe alerta visual e sonoro para `CH-101`, com `idChamado` e tempo decorrido; O chamado continua "Em Triagem" depois do alerta, e o Médico Regulador consegue classificar normalmente (passo 6); Ao confirmar a classificação, o cronômetro é parado e o alerta deixa de ser exibido; Existe registro do alerta com `idChamado`, Médico Regulador responsável, data e horário (RN-09).
+Aos 120 segundos de triagem (passo 4), nenhum alerta é exibido; Ao passar de 4 minutos desde o acolhimento (240 segundos); o painel exibe alerta visual e sonoro para `CH-101`, com `idChamado` e tempo decorrido; O chamado continua "Em Triagem" depois do alerta, e o Médico Regulador consegue classificar normalmente (passo 6); Ao confirmar a classificação, o cronômetro é parado e o alerta deixa de ser exibido; Existe registro do alerta com `idChamado`, Médico Regulador responsável, data e horário (RN-09).
 
 ## Resultado obtido
 
-`não executado`
+Idem ao resultado esperado
 
 ## Critério de aceite
 

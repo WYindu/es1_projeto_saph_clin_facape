@@ -34,16 +34,10 @@
 | — | — | Não possui contratos consumidos | — |
 
 ## Contratos fornecidos
-<<<<<<< HEAD
 
-| Contrato | Destino | Campo crítico |
-| --- | --- | --- |
-| chamado_classificado | Contrato C1 `chamado_classificado` para G2 | prioridade |
-=======
 | Contrato | Destino | Campo crítico | Estabilidade |
 | --- | --- | --- | --- |
 | C1 `chamado_classificado` | G2 | `prioridade` | estável |
->>>>>>> testes_de_aceite
 
 ## Pendências
 

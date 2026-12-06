@@ -29,6 +29,7 @@
 | Contrato | Origem | Uso no módulo | Campo crítico |
 | --- | --- | --- | --- |
 |  |  |  |  |
+| Não possui contratos consumidos |
 
 ## Contratos fornecidos
 | Contrato | Destino | Campo crítico | Estabilidade |

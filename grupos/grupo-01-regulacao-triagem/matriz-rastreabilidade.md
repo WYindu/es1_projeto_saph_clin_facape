@@ -1,5 +1,8 @@
 # Matriz de Rastreabilidade — G01
 
+> Preencha conforme o modelo em `docs/templates/matriz-rastreabilidade.md`.
+> Célula vazia é pendência: use `pendente` explicitamente.
+
 ## Requisitos funcionais
 
 | RF | Descrição curta | Caso de uso | Classe(s) | Sequência | Caso de teste | Status |
@@ -28,8 +31,7 @@
 
 | Contrato | Origem | Uso no módulo | Campo crítico |
 | --- | --- | --- | --- |
-|  |  |  |  |
-| Não possui contratos consumidos |
+| — | — | Não possui contratos consumidos | — |
 
 ## Contratos fornecidos
 | Contrato | Destino | Campo crítico | Estabilidade |

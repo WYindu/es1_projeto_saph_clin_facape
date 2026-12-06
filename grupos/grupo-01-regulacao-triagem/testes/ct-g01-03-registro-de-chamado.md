@@ -44,7 +44,7 @@ Os dados são coletados e salvos em até 90 segundos; o TASI visualiza 100% dos 
 
 ## Resultado obtido
 
-`não executado`
+Idem resultado esperado
 
 ## Critério de aceite
 

@@ -49,7 +49,7 @@ A é aceito (`Aberto`); B é encerrado por duplicidade com motivo `CHAMADO_DUPLI
 
 ## Resultado obtido
 
- `não executado`
+Idem resultado esperado
 
 ## Critério de aceite
 

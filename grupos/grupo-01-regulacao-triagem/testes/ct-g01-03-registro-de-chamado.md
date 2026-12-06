@@ -51,7 +51,4 @@ Os dados são coletados e salvos em até 90 segundos; o TASI visualiza 100% dos 
 O chamado existe com ID único, status "Aberto" e todos os dados enviados pelo Acolhimento, registrado em até 90 segundos.
 
 ## Observações
-
-Ambiguidade: detalhar a forma de passagem de informações do Acolhimento para o TASI. 
-
 ---

@@ -81,13 +81,13 @@ justificados.
 
 | Artefato | M1 (Aula 18) | M2 (Aula 24) | M3 (Aula 27) |
 | --- | --- | --- | --- |
-| E1 Visão e escopo | pendente | — | — |
-| E2 Catálogo RF/RNF | pendente | — | — |
-| E3 Casos de uso | pendente | — | — |
-| E4 Classes + dicionário | — | pendente | — |
-| E5 Sequência + estados | — | pendente | — |
-| E6 ADRs, matriz e testes | — | parcial | pendente |
-| E7 Protótipos + relatório | — | — | pendente |
+| E1 Visão e escopo | concluido | — | — |
+| E2 Catálogo RF/RNF | concluído | — | — |
+| E3 Casos de uso | concluído | — | — |
+| E4 Classes + dicionário | — | concluído | — |
+| E5 Sequência + estados | — | concluído | — |
+| E6 ADRs, matriz e testes | — | concluído | concluído |
+| E7 Protótipos + relatório | — | — | concluído |
 
 Atualize esta tabela a cada PR: é o primeiro lugar onde o professor olha.
 
